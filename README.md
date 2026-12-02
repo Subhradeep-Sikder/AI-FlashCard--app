@@ -82,6 +82,7 @@ Follow these instructions to configure and run the development environment local
 * **Cloud Syncing.** 
 * **Multi-Page Support.** 
 * **Text-to-Speech.** 
+* **Updated UI/UX.** 
 
 ---
 
